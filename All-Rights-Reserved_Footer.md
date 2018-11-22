@@ -1,1 +1,0 @@
-This is the first unofficial wiki of the project.
